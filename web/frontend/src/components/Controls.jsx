@@ -1,6 +1,6 @@
 function Segmented({ value, onChange, options, label }) {
   return (
-    <div role="radiogroup" aria-label={label} className="grid grid-cols-2 gap-1 rounded-md bg-ink p-1">
+    <div role="radiogroup" aria-label={label} className="grid grid-cols-2 gap-1 rounded-md border border-sun-dim bg-ink p-1">
       {options.map((o) => (
         <button
           key={o.value}
@@ -9,7 +9,7 @@ function Segmented({ value, onChange, options, label }) {
           aria-checked={value === o.value}
           onClick={() => onChange(o.value)}
           className={`rounded px-3 py-2 text-sm font-medium transition-colors ${
-            value === o.value ? "bg-silver text-ink" : "text-mist hover:text-silver"
+            value === o.value ? "bg-sun text-ink" : "text-mist hover:text-sun"
           }`}
         >
           {o.label}
@@ -34,6 +34,7 @@ function Slider({ id, label, hint, value, min, max, step, onChange, format = (v)
         step={step}
         value={value}
         disabled={disabled}
+        style={{ "--pct": `${((value - min) / (max - min)) * 100}%` }}
         onChange={(e) => onChange(Number(e.target.value))}
       />
       {hint && <p className="text-xs leading-relaxed text-mist">{hint}</p>}
@@ -98,7 +99,7 @@ export default function Controls({ params, setParams }) {
           <label className="flex cursor-pointer items-center gap-2 text-sm text-mist">
             <input
               type="checkbox"
-              className="h-4 w-4 accent-[var(--color-safelight)]"
+              className="h-4 w-4 accent-[var(--color-sun)]"
               checked={params.source_age === "auto"}
               onChange={(e) => set("source_age")(e.target.checked ? "auto" : 30)}
             />
@@ -119,8 +120,8 @@ export default function Controls({ params, setParams }) {
         )}
       </div>
 
-      <details className="group rounded-md border border-ink-3 px-4 py-3">
-        <summary className="cursor-pointer text-sm text-mist group-open:text-silver">Advanced</summary>
+      <details className="group rounded-md border border-sun-dim px-4 py-3 open:border-sun-deep">
+        <summary className="cursor-pointer text-sm text-mist group-open:text-sun">Advanced</summary>
         <div className="mt-4 space-y-5">
           <Slider
             id="delta-max"
@@ -136,7 +137,7 @@ export default function Controls({ params, setParams }) {
           <label className="flex cursor-pointer items-center gap-2 text-sm text-silver">
             <input
               type="checkbox"
-              className="h-4 w-4 accent-[var(--color-safelight)]"
+              className="h-4 w-4 accent-[var(--color-sun)]"
               checked={params.align}
               onChange={(e) => set("align")(e.target.checked)}
             />

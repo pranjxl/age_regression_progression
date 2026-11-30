@@ -27,7 +27,7 @@ export default function CompareSlider({ before, after, beforeLabel = "Original",
         <img src={before} alt={beforeLabel} className="h-full w-full object-cover" draggable={false} />
       </div>
 
-      <div className="pointer-events-none absolute inset-y-0 w-px bg-silver/90" style={{ left: `${pos}%` }} />
+      <div className="pointer-events-none absolute inset-y-0 w-0.5 bg-sun" style={{ left: `${pos}%` }} />
       <button
         type="button"
         role="slider"
@@ -39,7 +39,7 @@ export default function CompareSlider({ before, after, beforeLabel = "Original",
           if (e.key === "ArrowLeft") setPos((p) => Math.max(0, p - 5));
           if (e.key === "ArrowRight") setPos((p) => Math.min(100, p + 5));
         }}
-        className="absolute top-1/2 grid h-10 w-10 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full border border-silver/70 bg-ink/80 text-silver backdrop-blur"
+        className="absolute top-1/2 grid h-10 w-10 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full border-2 border-sun bg-ink/85 text-sun backdrop-blur"
         style={{ left: `${pos}%` }}
       >
         <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
@@ -47,8 +47,8 @@ export default function CompareSlider({ before, after, beforeLabel = "Original",
         </svg>
       </button>
 
-      <span className="absolute bottom-3 left-3 rounded bg-ink/75 px-2 py-1 text-xs text-silver">{beforeLabel}</span>
-      <span className="absolute bottom-3 right-3 rounded bg-ink/75 px-2 py-1 text-xs text-silver">{afterLabel}</span>
+      <span className="absolute bottom-3 left-3 rounded border border-sun-dim bg-ink/80 px-2 py-1 text-xs text-silver">{beforeLabel}</span>
+      <span className="absolute bottom-3 right-3 rounded border border-sun-deep bg-ink/80 px-2 py-1 text-xs text-sun">{afterLabel}</span>
     </div>
   );
 }

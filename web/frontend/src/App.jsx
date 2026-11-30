@@ -44,12 +44,12 @@ function StatusLight({ info }) {
     <span className="inline-flex items-center gap-2.5 text-sm">
       <span
         className={`h-2.5 w-2.5 rounded-full ${
-          info.online ? "safelight-dot bg-safelight" : "border border-mist"
+          info.online ? "sun-dot bg-sun" : "border border-sun-deep"
         }`}
         aria-hidden="true"
       />
       {info.online ? (
-        <span className="text-silver">
+        <span className="text-sun">
           GPU online<span className="hidden text-mist sm:inline">{info.gpu ? `, ${info.gpu.replace(/^NVIDIA\s+/i, "")}` : ""}</span>
         </span>
       ) : (
@@ -139,7 +139,12 @@ export default function App() {
   return (
     <div className="min-h-screen">
       <header className="mx-auto flex max-w-6xl items-center justify-between px-5 py-5 sm:px-8">
-        <span className="font-display text-lg font-bold tracking-tight">Age Shift</span>
+        <span className="relative inline-block pb-2 font-display text-xl font-bold tracking-tight">
+          Age Shift
+          <svg className="brand-underline absolute -bottom-0.5 left-[-4%] w-[108%]" viewBox="0 0 120 12" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M3 8.5 C 28 2.5, 58 2, 82 5.5 S 112 9.5, 117 4" fill="none" stroke="var(--color-sun)" strokeWidth="3.2" strokeLinecap="round" />
+          </svg>
+        </span>
         <StatusLight info={worker} />
       </header>
 
@@ -155,7 +160,7 @@ export default function App() {
         </section>
 
         {!worker.loading && !worker.online && (
-          <div role="status" className="mb-8 rounded-md border border-ink-3 bg-ink-2 px-5 py-4 text-sm leading-relaxed text-mist">
+          <div role="status" className="mb-8 rounded-md border border-sun-dim border-l-4 border-l-sun bg-ink-2 px-5 py-4 text-sm leading-relaxed text-mist">
             <span className="text-silver">The live demo is off right now.</span> The model runs on my laptop's
             RTX 3060, so it only works while I have the worker running. Results from earlier runs are shown below.
           </div>
@@ -169,7 +174,7 @@ export default function App() {
               onDragLeave={() => setDragging(false)}
               onDrop={(e) => { e.preventDefault(); setDragging(false); pick(e.dataTransfer.files?.[0]); }}
               className={`relative flex aspect-[4/3] items-center justify-center overflow-hidden rounded-md border border-dashed transition-colors ${
-                dragging ? "border-safelight bg-ink-2" : "border-ink-3 bg-ink-2/60"
+                dragging ? "border-sun bg-ink-2" : "border-sun-deep/70 bg-ink-2/60 hover:border-sun"
               }`}
             >
               {preview ? (
@@ -183,7 +188,7 @@ export default function App() {
               <button
                 type="button"
                 onClick={() => inputRef.current?.click()}
-                className="absolute bottom-3 right-3 rounded bg-ink/85 px-3 py-1.5 text-sm text-silver backdrop-blur hover:bg-ink"
+                className="absolute bottom-3 right-3 rounded border border-sun-deep bg-ink/85 px-3 py-1.5 text-sm text-sun backdrop-blur hover:border-sun"
               >
                 {preview ? "Change photo" : "Choose photo"}
               </button>
@@ -202,7 +207,7 @@ export default function App() {
               type="button"
               onClick={run}
               disabled={!canRun}
-              className="w-full rounded-md bg-safelight px-5 py-3.5 font-display text-lg font-bold text-ink transition-colors hover:bg-safelight-deep disabled:cursor-not-allowed disabled:bg-ink-3 disabled:text-mist"
+              className="w-full rounded-md bg-sun px-5 py-3.5 font-display text-lg font-bold text-ink transition-colors shadow-[0_0_0_1px_var(--color-sun-deep),0_6px_24px_-8px_rgba(255,210,63,.55)] hover:bg-sun-deep disabled:cursor-not-allowed disabled:bg-ink-3 disabled:text-mist disabled:shadow-none"
             >
               {busy ? "Working…" : buttonText}
             </button>
@@ -214,7 +219,7 @@ export default function App() {
           </aside>
 
           {/* ── Right: stage ── */}
-          <section aria-live="polite" className="min-w-0">
+          <section aria-live="polite" className="min-w-0 rounded-lg border border-sun-dim p-2 sm:p-3">
             {result && current ? (
               <div className="space-y-4">
                 <CompareSlider
@@ -234,7 +239,7 @@ export default function App() {
                           onClick={() => setFrame(i)}
                           aria-pressed={i === frame}
                           className={`overflow-hidden rounded-sm ring-2 transition ${
-                            i === frame ? "ring-safelight" : "ring-transparent opacity-70 hover:opacity-100"
+                            i === frame ? "ring-sun" : "ring-sun-dim opacity-70 hover:opacity-100 hover:ring-sun-deep"
                           }`}
                         >
                           <img src={publicUrl(o.path)} alt={o.label} className="aspect-square w-full object-cover" />
@@ -248,7 +253,7 @@ export default function App() {
                   </div>
                 )}
 
-                <dl className="grid grid-cols-2 gap-x-6 gap-y-3 text-sm sm:grid-cols-4">
+                <dl className="grid grid-cols-2 gap-x-6 gap-y-3 border-t border-sun-dim pt-4 text-sm sm:grid-cols-4">
                   {meta?.estimated_input_age != null && (
                     <div><dt className="text-mist">Estimated age in</dt><dd className="text-silver tabular-nums">~{Math.round(meta.estimated_input_age)} yrs</dd></div>
                   )}
@@ -264,7 +269,7 @@ export default function App() {
 
                 <a
                   href={`${publicUrl(current.path)}?download=age-shift-${current.label.toLowerCase().replace(/\s+/g, "-")}.jpg`}
-                  className="inline-block rounded-md border border-ink-3 px-4 py-2 text-sm text-silver hover:border-mist"
+                  className="inline-block rounded-md border border-sun-deep px-4 py-2 text-sm text-sun hover:border-sun hover:bg-sun hover:text-ink"
                 >
                   Download this frame
                 </a>
@@ -272,7 +277,7 @@ export default function App() {
             ) : busy ? (
               <div className="grid aspect-square w-full place-items-center rounded-md bg-ink-2">
                 <div className="text-center">
-                  <span className="safelight-dot mx-auto mb-4 block h-3 w-3 rounded-full bg-safelight" aria-hidden="true" />
+                  <span className="sun-dot mx-auto mb-4 block h-3 w-3 rounded-full bg-sun" aria-hidden="true" />
                   <p className="text-silver">{phaseText}</p>
                   <p className="mt-1 text-sm text-mist">Usually a few seconds once the GPU picks it up.</p>
                 </div>
@@ -296,8 +301,8 @@ export default function App() {
           <h2 className="font-display text-2xl font-bold tracking-tight sm:text-3xl">What happens to your photo</h2>
           <ol className="mt-8 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
             {PIPELINE.map(([t, d], i) => (
-              <li key={t} className="border-t border-ink-3 pt-4">
-                <span className="font-display text-sm text-safelight">{i + 1}</span>
+              <li key={t} className="border-t-2 border-sun-dim pt-4 first:border-sun">
+                <span className="font-display text-sm text-sun">{i + 1}</span>
                 <h3 className="mt-1 font-display text-lg font-bold">{t}</h3>
                 <p className="mt-2 text-sm leading-relaxed text-mist">{d}</p>
               </li>
@@ -310,12 +315,12 @@ export default function App() {
         </section>
       </main>
 
-      <footer className="border-t border-ink-3">
+      <footer className="border-t border-sun-dim">
         <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 px-5 py-6 text-sm text-mist sm:px-8">
-          <span>Made by Pranjal Singh</span>
+          <span>Made by <span className="text-sun">Pranjal Singh</span></span>
           <span className="flex gap-5">
-            <a href={GITHUB} className="hover:text-silver" target="_blank" rel="noreferrer">Source on GitHub</a>
-            <a href={LINKEDIN} className="hover:text-silver" target="_blank" rel="noreferrer">LinkedIn</a>
+            <a href={GITHUB} className="hover:text-sun" target="_blank" rel="noreferrer">Source on GitHub</a>
+            <a href={LINKEDIN} className="hover:text-sun" target="_blank" rel="noreferrer">LinkedIn</a>
           </span>
         </div>
       </footer>

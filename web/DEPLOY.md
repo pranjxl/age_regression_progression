@@ -88,3 +88,26 @@ npm run dev
 - **Built-in limits:** 5 MB per upload, at most 5 jobs in the queue, and everything is deleted after `RETENTION_MINUTES`.
 - **Offline gallery:** the site shows `web/frontend/public/samples/results.png` when the worker is off. Replace it with your best before/after grid. Bigger, sharper examples make a better first impression.
 - **Recording a video:** set **Timeline** mode with strength around 1.2–1.5. The filmstrip and drag slider look best on camera.
+
+## Recording a demo (MP4 + GIF)
+
+`web/record_demo.py` controls the live site with Playwright, records frames directly from Chrome, and **trims the loading waits** (worker check, upload, GPU render, image download). Each wait keeps a 0.8 s glimpse of "Rendering on RTX 3060…" so viewers can see the render happened on your GPU. It produces two separate files:
+
+- `recordings/demo.mp4`: the full walkthrough (older → younger → timeline → advanced settings → pipeline section), 1440×900, 30 fps, H.264.
+- `recordings/demo.gif`: a short highlight (upload → older + drag compare → timeline filmstrip). The script automatically lowers the size and fps until the file is under 9.5 MB.
+
+```bash
+pip install playwright imageio imageio-ffmpeg pillow numpy
+python -m playwright install chromium
+
+# worker.py must be running in another terminal
+python web/record_demo.py --url https://<name>.vercel.app --photo input_images/a.jpg --photo2 input_images/b.jpg
+```
+
+Options:
+
+- `--headed`: watch the browser while it records.
+- `--gif-mb 8`: set a tighter size limit for the GIF.
+- `--width/--height`: change the video size.
+
+To change what goes into the GIF, edit the `with rec.gif():` blocks in `run_script()`. Anything wrapped in `with rec.cut():` is trimmed from both files.
