@@ -116,3 +116,5 @@ web/frontend/dist/
 # Keep the offline-gallery sample image
 !web/frontend/public/samples/*.png
 
+
+data/eval_faces/

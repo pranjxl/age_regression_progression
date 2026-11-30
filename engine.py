@@ -111,7 +111,7 @@ class AgeEngine:
             st = torch.load(age_ckpt, map_location="cpu")
             st = st.get("state_dict", st)
             st = {k[4:] if k.startswith("vgg.") else k: v for k, v in st.items()}
-            dex.load_state_dict(st, strict=False)
+            dex.model.load_state_dict(st, strict=True)
             self.dex = dex.to(self.device).eval()
 
         self.to_tensor = transforms.Compose([
@@ -191,7 +191,7 @@ class AgeEngine:
             source_age = est_in if est_in is not None else 30.0
 
         codes = self._encode(inp, source_age)
-        delta = self.adapter(codes)
+        delta = self.adapter(codes) - codes
         per_layer = delta.norm(dim=-1, keepdim=True)
         delta = delta * (per_layer.clamp(max=delta_max) / (per_layer + 1e-8))
 

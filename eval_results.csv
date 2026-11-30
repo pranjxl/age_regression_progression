@@ -1,0 +1,251 @@
+image,alpha,label,in_age,out_age,delta_age,id_cos_sim,timeline_s
+ffhq_0000.png,-1.0,Younger,1.1,1.6,0.5,0.3468,3.3
+ffhq_0000.png,-0.5,Slightly younger,1.1,1.3,0.2,0.3481,3.3
+ffhq_0000.png,0.0,Reconstruction,1.1,1.4,0.3,0.3619,3.3
+ffhq_0000.png,0.5,Slightly older,1.1,1.4,0.3,0.3696,3.3
+ffhq_0000.png,1.0,Older,1.1,1.4,0.3,0.3696,3.3
+ffhq_0001.png,-1.0,Younger,35.3,23.2,-12.1,0.4195,0.78
+ffhq_0001.png,-0.5,Slightly younger,35.3,23.8,-11.5,0.431,0.78
+ffhq_0001.png,0.0,Reconstruction,35.3,26.8,-8.5,0.429,0.78
+ffhq_0001.png,0.5,Slightly older,35.3,29.7,-5.6,0.4575,0.78
+ffhq_0001.png,1.0,Older,35.3,37.0,1.7,0.4522,0.78
+ffhq_0002.png,-1.0,Younger,37.9,20.8,-17.1,0.2645,0.78
+ffhq_0002.png,-0.5,Slightly younger,37.9,24.8,-13.1,0.2647,0.78
+ffhq_0002.png,0.0,Reconstruction,37.9,31.0,-6.9,0.263,0.78
+ffhq_0002.png,0.5,Slightly older,37.9,42.4,4.5,0.2129,0.78
+ffhq_0002.png,1.0,Older,37.9,45.1,7.2,0.2121,0.78
+ffhq_0003.png,-1.0,Younger,1.8,1.6,-0.2,0.4071,0.8
+ffhq_0003.png,-0.5,Slightly younger,1.8,1.6,-0.2,0.4064,0.8
+ffhq_0003.png,0.0,Reconstruction,1.8,1.4,-0.4,0.4045,0.8
+ffhq_0003.png,0.5,Slightly older,1.8,1.7,-0.1,0.4095,0.8
+ffhq_0003.png,1.0,Older,1.8,2.0,0.2,0.3829,0.8
+ffhq_0004.png,-1.0,Younger,30.9,12.8,-18.1,0.3485,0.81
+ffhq_0004.png,-0.5,Slightly younger,30.9,16.8,-14.1,0.3433,0.81
+ffhq_0004.png,0.0,Reconstruction,30.9,15.6,-15.3,0.3627,0.81
+ffhq_0004.png,0.5,Slightly older,30.9,18.6,-12.3,0.3752,0.81
+ffhq_0004.png,1.0,Older,30.9,25.3,-5.6,0.3779,0.81
+ffhq_0005.png,-1.0,Younger,36.6,27.5,-9.1,0.327,0.83
+ffhq_0005.png,-0.5,Slightly younger,36.6,30.0,-6.6,0.2998,0.83
+ffhq_0005.png,0.0,Reconstruction,36.6,35.3,-1.3,0.3164,0.83
+ffhq_0005.png,0.5,Slightly older,36.6,38.1,1.5,0.3107,0.83
+ffhq_0005.png,1.0,Older,36.6,41.4,4.8,0.3135,0.83
+ffhq_0006.png,-1.0,Younger,23.4,21.9,-1.5,0.1679,0.81
+ffhq_0006.png,-0.5,Slightly younger,23.4,20.8,-2.6,0.1893,0.81
+ffhq_0006.png,0.0,Reconstruction,23.4,22.5,-0.9,0.1645,0.81
+ffhq_0006.png,0.5,Slightly older,23.4,24.8,1.4,0.151,0.81
+ffhq_0006.png,1.0,Older,23.4,26.0,2.6,0.1553,0.81
+ffhq_0007.png,-1.0,Younger,6.2,3.6,-2.6,0.372,0.85
+ffhq_0007.png,-0.5,Slightly younger,6.2,3.6,-2.6,0.3746,0.85
+ffhq_0007.png,0.0,Reconstruction,6.2,4.0,-2.2,0.382,0.85
+ffhq_0007.png,0.5,Slightly older,6.2,4.7,-1.5,0.3711,0.85
+ffhq_0007.png,1.0,Older,6.2,5.0,-1.2,0.4035,0.85
+ffhq_0008.png,-1.0,Younger,52.1,50.6,-1.5,0.4088,0.84
+ffhq_0008.png,-0.5,Slightly younger,52.1,59.1,7.0,0.3919,0.84
+ffhq_0008.png,0.0,Reconstruction,52.1,60.3,8.2,0.3582,0.84
+ffhq_0008.png,0.5,Slightly older,52.1,60.5,8.4,0.3357,0.84
+ffhq_0008.png,1.0,Older,52.1,63.4,11.3,0.3106,0.84
+ffhq_0009.png,-1.0,Younger,26.1,18.6,-7.5,0.3913,0.8
+ffhq_0009.png,-0.5,Slightly younger,26.1,22.0,-4.1,0.3908,0.8
+ffhq_0009.png,0.0,Reconstruction,26.1,22.5,-3.6,0.3799,0.8
+ffhq_0009.png,0.5,Slightly older,26.1,25.1,-1.0,0.3658,0.8
+ffhq_0009.png,1.0,Older,26.1,32.1,6.0,0.3443,0.8
+ffhq_0010.png,-1.0,Younger,5.1,3.2,-1.9,0.3991,0.84
+ffhq_0010.png,-0.5,Slightly younger,5.1,4.0,-1.1,0.3995,0.84
+ffhq_0010.png,0.0,Reconstruction,5.1,4.4,-0.7,0.407,0.84
+ffhq_0010.png,0.5,Slightly older,5.1,5.0,-0.1,0.3913,0.84
+ffhq_0010.png,1.0,Older,5.1,4.5,-0.6,0.4144,0.84
+ffhq_0011.png,-1.0,Younger,42.9,26.3,-16.6,0.2259,0.85
+ffhq_0011.png,-0.5,Slightly younger,42.9,32.2,-10.7,0.2345,0.85
+ffhq_0011.png,0.0,Reconstruction,42.9,36.5,-6.4,0.2013,0.85
+ffhq_0011.png,0.5,Slightly older,42.9,44.8,1.9,0.2122,0.85
+ffhq_0011.png,1.0,Older,42.9,54.8,11.9,0.1754,0.85
+ffhq_0012.png,-1.0,Younger,28.1,19.4,-8.7,0.388,0.77
+ffhq_0012.png,-0.5,Slightly younger,28.1,22.5,-5.6,0.3956,0.77
+ffhq_0012.png,0.0,Reconstruction,28.1,24.5,-3.6,0.4127,0.77
+ffhq_0012.png,0.5,Slightly older,28.1,26.2,-1.9,0.3989,0.77
+ffhq_0012.png,1.0,Older,28.1,34.3,6.2,0.3895,0.77
+ffhq_0013.png,-1.0,Younger,5.7,2.5,-3.2,0.3367,0.84
+ffhq_0013.png,-0.5,Slightly younger,5.7,2.8,-2.9,0.3395,0.84
+ffhq_0013.png,0.0,Reconstruction,5.7,2.9,-2.8,0.3276,0.84
+ffhq_0013.png,0.5,Slightly older,5.7,3.9,-1.8,0.3255,0.84
+ffhq_0013.png,1.0,Older,5.7,3.1,-2.6,0.3469,0.84
+ffhq_0014.png,-1.0,Younger,6.2,4.8,-1.4,0.2986,0.81
+ffhq_0014.png,-0.5,Slightly younger,6.2,5.2,-1.0,0.2743,0.81
+ffhq_0014.png,0.0,Reconstruction,6.2,5.5,-0.7,0.2779,0.81
+ffhq_0014.png,0.5,Slightly older,6.2,5.3,-0.9,0.2635,0.81
+ffhq_0014.png,1.0,Older,6.2,5.4,-0.8,0.2741,0.81
+ffhq_0015.png,-1.0,Younger,24.4,15.9,-8.5,0.2297,0.81
+ffhq_0015.png,-0.5,Slightly younger,24.4,17.9,-6.5,0.2185,0.81
+ffhq_0015.png,0.0,Reconstruction,24.4,17.5,-6.9,0.2154,0.81
+ffhq_0015.png,0.5,Slightly older,24.4,18.9,-5.5,0.2116,0.81
+ffhq_0015.png,1.0,Older,24.4,18.9,-5.5,0.2216,0.81
+ffhq_0016.png,-1.0,Younger,36.5,25.9,-10.6,0.4495,0.84
+ffhq_0016.png,-0.5,Slightly younger,36.5,28.8,-7.7,0.4491,0.84
+ffhq_0016.png,0.0,Reconstruction,36.5,34.4,-2.1,0.4403,0.84
+ffhq_0016.png,0.5,Slightly older,36.5,41.3,4.8,0.4359,0.84
+ffhq_0016.png,1.0,Older,36.5,45.4,8.9,0.3868,0.84
+ffhq_0017.png,-1.0,Younger,37.1,26.2,-10.9,0.3627,0.77
+ffhq_0017.png,-0.5,Slightly younger,37.1,29.6,-7.5,0.3578,0.77
+ffhq_0017.png,0.0,Reconstruction,37.1,35.0,-2.1,0.3464,0.77
+ffhq_0017.png,0.5,Slightly older,37.1,39.0,1.9,0.3232,0.77
+ffhq_0017.png,1.0,Older,37.1,44.5,7.4,0.3138,0.77
+ffhq_0018.png,-1.0,Younger,46.0,26.1,-19.9,0.4587,0.82
+ffhq_0018.png,-0.5,Slightly younger,46.0,33.1,-12.9,0.5024,0.82
+ffhq_0018.png,0.0,Reconstruction,46.0,39.4,-6.6,0.5035,0.82
+ffhq_0018.png,0.5,Slightly older,46.0,45.2,-0.8,0.5383,0.82
+ffhq_0018.png,1.0,Older,46.0,57.0,11.0,0.5277,0.82
+ffhq_0019.png,-1.0,Younger,25.4,22.7,-2.7,0.1242,0.83
+ffhq_0019.png,-0.5,Slightly younger,25.4,24.4,-1.0,0.1162,0.83
+ffhq_0019.png,0.0,Reconstruction,25.4,25.5,0.1,0.1398,0.83
+ffhq_0019.png,0.5,Slightly older,25.4,27.4,2.0,0.1353,0.83
+ffhq_0019.png,1.0,Older,25.4,34.8,9.4,0.1104,0.83
+ffhq_0020.png,-1.0,Younger,23.7,13.4,-10.3,0.3927,0.83
+ffhq_0020.png,-0.5,Slightly younger,23.7,11.6,-12.1,0.3837,0.83
+ffhq_0020.png,0.0,Reconstruction,23.7,15.6,-8.1,0.3813,0.83
+ffhq_0020.png,0.5,Slightly older,23.7,16.6,-7.1,0.3797,0.83
+ffhq_0020.png,1.0,Older,23.7,24.8,1.1,0.3517,0.83
+ffhq_0021.png,-1.0,Younger,60.2,42.4,-17.8,0.2893,0.82
+ffhq_0021.png,-0.5,Slightly younger,60.2,45.5,-14.7,0.3061,0.82
+ffhq_0021.png,0.0,Reconstruction,60.2,57.7,-2.5,0.3317,0.82
+ffhq_0021.png,0.5,Slightly older,60.2,59.4,-0.8,0.3215,0.82
+ffhq_0021.png,1.0,Older,60.2,59.9,-0.3,0.297,0.82
+ffhq_0022.png,-1.0,Younger,28.0,25.2,-2.8,0.5133,0.85
+ffhq_0022.png,-0.5,Slightly younger,28.0,25.3,-2.7,0.5299,0.85
+ffhq_0022.png,0.0,Reconstruction,28.0,25.6,-2.4,0.5414,0.85
+ffhq_0022.png,0.5,Slightly older,28.0,27.7,-0.3,0.5534,0.85
+ffhq_0022.png,1.0,Older,28.0,34.5,6.5,0.5317,0.85
+ffhq_0023.png,-1.0,Younger,44.8,31.7,-13.1,0.5379,0.83
+ffhq_0023.png,-0.5,Slightly younger,44.8,33.1,-11.7,0.5517,0.83
+ffhq_0023.png,0.0,Reconstruction,44.8,35.0,-9.8,0.5804,0.83
+ffhq_0023.png,0.5,Slightly older,44.8,37.4,-7.4,0.5979,0.83
+ffhq_0023.png,1.0,Older,44.8,42.1,-2.7,0.5907,0.83
+ffhq_0024.png,-1.0,Younger,42.5,32.5,-10.0,0.2735,0.82
+ffhq_0024.png,-0.5,Slightly younger,42.5,31.0,-11.5,0.2685,0.82
+ffhq_0024.png,0.0,Reconstruction,42.5,33.9,-8.6,0.2714,0.82
+ffhq_0024.png,0.5,Slightly older,42.5,35.9,-6.6,0.2646,0.82
+ffhq_0024.png,1.0,Older,42.5,39.8,-2.7,0.2819,0.82
+ffhq_0025.png,-1.0,Younger,31.7,25.5,-6.2,0.4482,0.84
+ffhq_0025.png,-0.5,Slightly younger,31.7,25.4,-6.3,0.4521,0.84
+ffhq_0025.png,0.0,Reconstruction,31.7,26.8,-4.9,0.4557,0.84
+ffhq_0025.png,0.5,Slightly older,31.7,32.0,0.3,0.4706,0.84
+ffhq_0025.png,1.0,Older,31.7,34.3,2.6,0.4648,0.84
+ffhq_0026.png,-1.0,Younger,1.3,0.7,-0.6,0.3161,0.82
+ffhq_0026.png,-0.5,Slightly younger,1.3,0.8,-0.5,0.3404,0.82
+ffhq_0026.png,0.0,Reconstruction,1.3,0.9,-0.4,0.3475,0.82
+ffhq_0026.png,0.5,Slightly older,1.3,0.7,-0.6,0.3521,0.82
+ffhq_0026.png,1.0,Older,1.3,0.7,-0.6,0.3705,0.82
+ffhq_0027.png,-1.0,Younger,43.4,26.6,-16.8,0.3183,0.82
+ffhq_0027.png,-0.5,Slightly younger,43.4,29.3,-14.1,0.3428,0.82
+ffhq_0027.png,0.0,Reconstruction,43.4,34.2,-9.2,0.3242,0.82
+ffhq_0027.png,0.5,Slightly older,43.4,36.1,-7.3,0.3379,0.82
+ffhq_0027.png,1.0,Older,43.4,43.9,0.5,0.3702,0.82
+ffhq_0028.png,-1.0,Younger,60.1,41.9,-18.2,0.2758,0.8
+ffhq_0028.png,-0.5,Slightly younger,60.1,44.1,-16.0,0.2964,0.8
+ffhq_0028.png,0.0,Reconstruction,60.1,57.0,-3.1,0.2661,0.8
+ffhq_0028.png,0.5,Slightly older,60.1,57.3,-2.8,0.2344,0.8
+ffhq_0028.png,1.0,Older,60.1,59.3,-0.8,0.2407,0.8
+ffhq_0029.png,-1.0,Younger,42.9,31.3,-11.6,0.458,0.84
+ffhq_0029.png,-0.5,Slightly younger,42.9,34.1,-8.8,0.4289,0.84
+ffhq_0029.png,0.0,Reconstruction,42.9,36.2,-6.7,0.4332,0.84
+ffhq_0029.png,0.5,Slightly older,42.9,44.2,1.3,0.3957,0.84
+ffhq_0029.png,1.0,Older,42.9,47.8,4.9,0.3662,0.84
+ffhq_0030.png,-1.0,Younger,5.6,4.9,-0.7,0.4518,0.83
+ffhq_0030.png,-0.5,Slightly younger,5.6,4.6,-1.0,0.467,0.83
+ffhq_0030.png,0.0,Reconstruction,5.6,5.1,-0.5,0.4481,0.83
+ffhq_0030.png,0.5,Slightly older,5.6,5.4,-0.2,0.4025,0.83
+ffhq_0030.png,1.0,Older,5.6,5.6,0.0,0.3508,0.83
+ffhq_0031.png,-1.0,Younger,49.0,31.0,-18.0,0.3088,0.8
+ffhq_0031.png,-0.5,Slightly younger,49.0,35.3,-13.7,0.3255,0.8
+ffhq_0031.png,0.0,Reconstruction,49.0,43.9,-5.1,0.3379,0.8
+ffhq_0031.png,0.5,Slightly older,49.0,45.3,-3.7,0.3046,0.8
+ffhq_0031.png,1.0,Older,49.0,55.0,6.0,0.3062,0.8
+ffhq_0032.png,-1.0,Younger,35.5,29.7,-5.8,0.1793,0.81
+ffhq_0032.png,-0.5,Slightly younger,35.5,34.1,-1.4,0.1498,0.81
+ffhq_0032.png,0.0,Reconstruction,35.5,41.8,6.3,0.1449,0.81
+ffhq_0032.png,0.5,Slightly older,35.5,48.2,12.7,0.1445,0.81
+ffhq_0032.png,1.0,Older,35.5,59.5,24.0,0.1624,0.81
+ffhq_0033.png,-1.0,Younger,4.6,5.3,0.7,0.3792,0.83
+ffhq_0033.png,-0.5,Slightly younger,4.6,5.7,1.1,0.3978,0.83
+ffhq_0033.png,0.0,Reconstruction,4.6,5.8,1.2,0.3873,0.83
+ffhq_0033.png,0.5,Slightly older,4.6,6.0,1.4,0.3727,0.83
+ffhq_0033.png,1.0,Older,4.6,5.7,1.1,0.3808,0.83
+ffhq_0034.png,-1.0,Younger,56.3,37.1,-19.2,0.4183,0.83
+ffhq_0034.png,-0.5,Slightly younger,56.3,42.4,-13.9,0.442,0.83
+ffhq_0034.png,0.0,Reconstruction,56.3,45.3,-11.0,0.4541,0.83
+ffhq_0034.png,0.5,Slightly older,56.3,58.6,2.3,0.4725,0.83
+ffhq_0034.png,1.0,Older,56.3,59.9,3.6,0.4543,0.83
+ffhq_0035.png,-1.0,Younger,26.0,23.0,-3.0,0.2785,0.8
+ffhq_0035.png,-0.5,Slightly younger,26.0,23.5,-2.5,0.2512,0.8
+ffhq_0035.png,0.0,Reconstruction,26.0,23.5,-2.5,0.2483,0.8
+ffhq_0035.png,0.5,Slightly older,26.0,25.4,-0.6,0.2544,0.8
+ffhq_0035.png,1.0,Older,26.0,26.5,0.5,0.2427,0.8
+ffhq_0036.png,-1.0,Younger,43.0,27.4,-15.6,0.3362,0.82
+ffhq_0036.png,-0.5,Slightly younger,43.0,33.5,-9.5,0.3634,0.82
+ffhq_0036.png,0.0,Reconstruction,43.0,35.2,-7.8,0.3761,0.82
+ffhq_0036.png,0.5,Slightly older,43.0,43.5,0.5,0.4127,0.82
+ffhq_0036.png,1.0,Older,43.0,57.4,14.4,0.3799,0.82
+ffhq_0037.png,-1.0,Younger,24.9,23.5,-1.4,0.4472,0.82
+ffhq_0037.png,-0.5,Slightly younger,24.9,24.3,-0.6,0.4341,0.82
+ffhq_0037.png,0.0,Reconstruction,24.9,24.7,-0.2,0.4401,0.82
+ffhq_0037.png,0.5,Slightly older,24.9,25.7,0.8,0.4137,0.82
+ffhq_0037.png,1.0,Older,24.9,30.2,5.3,0.3789,0.82
+ffhq_0038.png,-1.0,Younger,2.6,2.3,-0.3,0.3517,0.82
+ffhq_0038.png,-0.5,Slightly younger,2.6,3.1,0.5,0.3788,0.82
+ffhq_0038.png,0.0,Reconstruction,2.6,3.8,1.2,0.3572,0.82
+ffhq_0038.png,0.5,Slightly older,2.6,5.3,2.7,0.358,0.82
+ffhq_0038.png,1.0,Older,2.6,5.6,3.0,0.3817,0.82
+ffhq_0039.png,-1.0,Younger,59.8,44.7,-15.1,0.2822,0.83
+ffhq_0039.png,-0.5,Slightly younger,59.8,46.8,-13.0,0.2853,0.83
+ffhq_0039.png,0.0,Reconstruction,59.8,59.6,-0.2,0.3274,0.83
+ffhq_0039.png,0.5,Slightly older,59.8,60.1,0.3,0.3137,0.83
+ffhq_0039.png,1.0,Older,59.8,60.7,0.9,0.2919,0.83
+ffhq_0040.png,-1.0,Younger,32.6,26.8,-5.8,0.4145,0.81
+ffhq_0040.png,-0.5,Slightly younger,32.6,28.8,-3.8,0.4559,0.81
+ffhq_0040.png,0.0,Reconstruction,32.6,31.7,-0.9,0.4521,0.81
+ffhq_0040.png,0.5,Slightly older,32.6,33.0,0.4,0.4879,0.81
+ffhq_0040.png,1.0,Older,32.6,34.8,2.2,0.4774,0.81
+ffhq_0041.png,-1.0,Younger,19.1,16.3,-2.8,0.3002,0.84
+ffhq_0041.png,-0.5,Slightly younger,19.1,15.9,-3.2,0.3053,0.84
+ffhq_0041.png,0.0,Reconstruction,19.1,18.5,-0.6,0.3207,0.84
+ffhq_0041.png,0.5,Slightly older,19.1,20.3,1.2,0.3245,0.84
+ffhq_0041.png,1.0,Older,19.1,23.8,4.7,0.3263,0.84
+ffhq_0042.png,-1.0,Younger,33.7,26.4,-7.3,0.3389,0.85
+ffhq_0042.png,-0.5,Slightly younger,33.7,26.4,-7.3,0.3768,0.85
+ffhq_0042.png,0.0,Reconstruction,33.7,27.1,-6.6,0.4107,0.85
+ffhq_0042.png,0.5,Slightly older,33.7,30.7,-3.0,0.4201,0.85
+ffhq_0042.png,1.0,Older,33.7,33.1,-0.6,0.4261,0.85
+ffhq_0043.png,-1.0,Younger,26.1,13.8,-12.3,0.435,0.82
+ffhq_0043.png,-0.5,Slightly younger,26.1,12.4,-13.7,0.4247,0.82
+ffhq_0043.png,0.0,Reconstruction,26.1,14.8,-11.3,0.4034,0.82
+ffhq_0043.png,0.5,Slightly older,26.1,15.4,-10.7,0.3943,0.82
+ffhq_0043.png,1.0,Older,26.1,19.2,-6.9,0.3927,0.82
+ffhq_0044.png,-1.0,Younger,42.5,31.3,-11.2,0.2419,0.84
+ffhq_0044.png,-0.5,Slightly younger,42.5,34.1,-8.4,0.2487,0.84
+ffhq_0044.png,0.0,Reconstruction,42.5,40.3,-2.2,0.2577,0.84
+ffhq_0044.png,0.5,Slightly older,42.5,44.2,1.7,0.2904,0.84
+ffhq_0044.png,1.0,Older,42.5,47.3,4.8,0.2842,0.84
+ffhq_0045.png,-1.0,Younger,37.1,29.0,-8.1,0.3586,0.84
+ffhq_0045.png,-0.5,Slightly younger,37.1,34.3,-2.8,0.3364,0.84
+ffhq_0045.png,0.0,Reconstruction,37.1,39.5,2.4,0.3446,0.84
+ffhq_0045.png,0.5,Slightly older,37.1,41.9,4.8,0.3583,0.84
+ffhq_0045.png,1.0,Older,37.1,45.3,8.2,0.3875,0.84
+ffhq_0046.png,-1.0,Younger,23.3,19.2,-4.1,0.3027,0.87
+ffhq_0046.png,-0.5,Slightly younger,23.3,20.9,-2.4,0.3098,0.87
+ffhq_0046.png,0.0,Reconstruction,23.3,20.1,-3.2,0.2793,0.87
+ffhq_0046.png,0.5,Slightly older,23.3,22.8,-0.5,0.2937,0.87
+ffhq_0046.png,1.0,Older,23.3,24.7,1.4,0.2642,0.87
+ffhq_0047.png,-1.0,Younger,32.4,23.4,-9.0,0.4318,0.82
+ffhq_0047.png,-0.5,Slightly younger,32.4,25.3,-7.1,0.4431,0.82
+ffhq_0047.png,0.0,Reconstruction,32.4,28.9,-3.5,0.466,0.82
+ffhq_0047.png,0.5,Slightly older,32.4,36.2,3.8,0.4656,0.82
+ffhq_0047.png,1.0,Older,32.4,58.0,25.6,0.4537,0.82
+ffhq_0048.png,-1.0,Younger,45.0,29.1,-15.9,0.3377,0.8
+ffhq_0048.png,-0.5,Slightly younger,45.0,33.9,-11.1,0.344,0.8
+ffhq_0048.png,0.0,Reconstruction,45.0,37.1,-7.9,0.3442,0.8
+ffhq_0048.png,0.5,Slightly older,45.0,41.8,-3.2,0.3446,0.8
+ffhq_0048.png,1.0,Older,45.0,46.5,1.5,0.3165,0.8
+ffhq_0049.png,-1.0,Younger,37.1,33.3,-3.8,0.5579,0.82
+ffhq_0049.png,-0.5,Slightly younger,37.1,34.2,-2.9,0.5865,0.82
+ffhq_0049.png,0.0,Reconstruction,37.1,43.0,5.9,0.5378,0.82
+ffhq_0049.png,0.5,Slightly older,37.1,46.0,8.9,0.5397,0.82
+ffhq_0049.png,1.0,Older,37.1,58.6,21.5,0.4828,0.82

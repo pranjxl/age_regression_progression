@@ -73,6 +73,29 @@ StyleGAN2 FFHQ generator (1024 × 1024)                   → aged / de-aged fac
 | 4–7 (mid) | face shape | `1 − preserve_id / 2` |
 | 8–17 (fine) | skin, wrinkles, hair texture | always `1` |
 
+## Evaluation
+
+Evaluated `checkpoints/adapter/adapter_ep1_step30000.pt` on **50 held-out FFHQ faces** (100% MediaPipe-aligned) across a 5-step latent timeline (`α ∈ {-1.0, -0.5, 0.0, +0.5, +1.0}`, `delta_max = 3.0`, `preserve_id = 0.0`) on an **NVIDIA GeForce RTX 3060 Laptop GPU**.
+
+### Quantitative Results (All 50 Faces)
+
+| Step | Alpha (`α`) | Mean ΔAge vs. Input | Mean ΔAge vs. Recon (`α=0`) | IR-SE50 Cos. Sim. (vs. Input) | ID Retention (vs. Recon) |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| Younger | `-1.0` | `-8.4 ± 6.3 yrs` | `-5.1 ± 4.7 yrs` | `0.354 ± 0.091` | `99.3%` |
+| Slightly younger | `-0.5` | `-6.4 ± 5.4 yrs` | `-3.1 ± 3.5 yrs` | `0.359 ± 0.096` | `100.2%` |
+| Reconstruction | `0.0` | `-3.3 ± 4.6 yrs` | `0.0 yrs` | `0.359 ± 0.097` | `100.0%` |
+| Slightly older | `+0.5` | `-0.3 ± 4.5 yrs` | `+3.0 ± 3.0 yrs` | `0.357 ± 0.102` | `99.2%` |
+| Older | `+1.0` | `+4.1 ± 6.7 yrs` | `+7.3 ± 6.3 yrs` | `0.350 ± 0.098` | `97.3%` |
+
+### Summary Metrics
+
+- **Age Span (`α = -1.0 → +1.0`):** `12.4 ± 9.4 yrs` across all 50 faces (`15.3 ± 8.3 yrs` on the 40 adult faces with DEX age ≥ 18).
+- **Monotonicity (`Younger < Recon < Older`):** **90.0% (45/50)** overall; **100.0% (40/40)** on adult faces (**72.5%** strict 5-step monotonicity on adults; **60.0%** overall).
+- **Identity Preservation:** Editing along `±1.0` retains **97.3%–99.3%** of the SAM/StyleGAN2 reconstruction's IR-SE50 cosine similarity (`< 0.01` absolute drop from `α = 0.0`).
+- **Inference Speed:** **0.82s** steady-state per 5-frame timeline (**~0.16s/frame**; `0.87s` including warmup) on an RTX 3060 Laptop GPU.
+
+> *Note: Perceived age and identity similarity are measured with DEX (VGG-16) and IR-SE50. Because both backbones also provide training supervision, these metrics measure consistency against the training objectives alongside latent-space controllability.*
+
 ## Live demo architecture
 
 ```
