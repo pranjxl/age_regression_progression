@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #15203a;
+  --color-ink-2: #1c2a48;
+  --color-ink-3: #2a3a5e;
+  --color-silver: #dce1ea;
+  --color-mist: #93a0b9;
+  --color-safelight: #f0a04b;
+  --color-safelight-deep: #c97a2a;
+  --color-alert: #ef8f8f;
+  --font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+}
+
+html { background: var(--color-ink); color: var(--color-silver); }
+body { font-family: var(--font-sans); -webkit-font-smoothing: antialiased; }
+
+:focus-visible { outline: 2px solid var(--color-safelight); outline-offset: 3px; border-radius: 4px; }
+
+/* Range inputs */
+input[type="range"] { appearance: none; width: 100%; height: 28px; background: transparent; cursor: pointer; }
+input[type="range"]::-webkit-slider-runnable-track { height: 4px; border-radius: 2px; background: var(--color-ink-3); }
+input[type="range"]::-moz-range-track { height: 4px; border-radius: 2px; background: var(--color-ink-3); }
+input[type="range"]::-webkit-slider-thumb {
+  appearance: none; width: 18px; height: 18px; margin-top: -7px; border-radius: 50%;
+  background: var(--color-silver); border: 3px solid var(--color-ink);
+  box-shadow: 0 0 0 1px var(--color-mist);
+}
+input[type="range"]::-moz-range-thumb {
+  width: 14px; height: 14px; border-radius: 50%;
+  background: var(--color-silver); border: 3px solid var(--color-ink);
+}
+input[type="range"]:disabled { opacity: .4; cursor: not-allowed; }
+
+/* Safelight glow — the one animated thing on the page */
+@keyframes safelight {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(240,160,75,.55); }
+  50%      { box-shadow: 0 0 0 6px rgba(240,160,75,0); }
+}
+.safelight-dot { animation: safelight 2.4s ease-in-out infinite; }
+
+/* Film edge for timeline frames */
+.film {
+  background:
+    radial-gradient(circle at 50% 50%, var(--color-ink) 2.5px, transparent 3px) top / 14px 10px repeat-x,
+    radial-gradient(circle at 50% 50%, var(--color-ink) 2.5px, transparent 3px) bottom / 14px 10px repeat-x,
+    #0e1628;
+  padding: 14px 10px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
