@@ -35,6 +35,10 @@ def preprocess_age(x):
 
 
 def age_from_logits(logits):
+    if isinstance(logits, (tuple, list)):
+        logits = logits[0]
+    if logits.ndim == 1 or logits.shape[-1] == 1:
+        return logits.view(-1)
     probs = F.softmax(logits, dim=-1)
     ages = torch.arange(logits.shape[-1], device=logits.device, dtype=probs.dtype)
     return (probs * ages).sum(dim=-1)
